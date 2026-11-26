@@ -11,7 +11,7 @@ class FerngeistGateway < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.0/ferngeist-gateway_2.2.0_darwin_amd64_brew.tar.gz"
-      sha256 "d0bc73c1b928b413370cc546ca6cbcbe5db202ba2f3292cc0df50cff63a72626"
+      sha256 "ec1a62847154cc0a670552dfafff4ae84278d03491d9eec17d7f8be58390c0fa"
 
       define_method(:install) do
         bin.install "ferngeist-gateway"
@@ -19,7 +19,7 @@ class FerngeistGateway < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.0/ferngeist-gateway_2.2.0_darwin_arm64_brew.tar.gz"
-      sha256 "c9658e2d2530c3bff955b1ad0f45e05ffbf089c3fa0ff4dad02e311c23e10a7a"
+      sha256 "8ac5b971e5a96c1ea78bb09484d3ad649fccd59a71881f6702719ca81e40449f"
 
       define_method(:install) do
         bin.install "ferngeist-gateway"
@@ -30,14 +30,14 @@ class FerngeistGateway < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.0/ferngeist-gateway_2.2.0_linux_amd64_brew.tar.gz"
-      sha256 "7835b427a1747214664825d7173831240e0bb5c87add33b874c12746dd8832aa"
+      sha256 "00e6d26e8d0efc55d03eb3d2e99accef08cf79f3541a107ed26808c1c0d06f20"
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.0/ferngeist-gateway_2.2.0_linux_arm64_brew.tar.gz"
-      sha256 "dfd0b9df1cf4602570a5d2e1a63fd4d016578ee80b7de59652351ab844adcf17"
+      sha256 "ab8bc66e8909e1e23ded2ca937f3b8b31c99e78d21634821dd46012ca8462631"
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
