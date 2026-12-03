@@ -5,21 +5,21 @@
 class FerngeistGateway < Formula
   desc "Self-hosted backend service for ACP-compatible agents"
   homepage "https://github.com/arafatamim/ferngeist-acp-gateway"
-  version "2.2.1"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.1/ferngeist-gateway_2.2.1_darwin_amd64_brew.tar.gz"
-      sha256 "72f9f96106b775308313d38de2f83efa7fad26c20c880ea9361a1277b902aefd"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.0/ferngeist-gateway_2.3.0_darwin_amd64_brew.tar.gz"
+      sha256 "227b9d4b286fab176cd448e6207f9cd4d68ce9ac5b2a054faf282fda6a1bca67"
 
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.1/ferngeist-gateway_2.2.1_darwin_arm64_brew.tar.gz"
-      sha256 "7be9d234975347fac64f7a8ccfc29c70c2f021663f3b3db7511f59d113e316c6"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.0/ferngeist-gateway_2.3.0_darwin_arm64_brew.tar.gz"
+      sha256 "11b2e4870403d9ce457f7d6e34062fd0c737d40ad256fe977a144a62fc33a159"
 
       define_method(:install) do
         bin.install "ferngeist-gateway"
@@ -29,15 +29,15 @@ class FerngeistGateway < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.1/ferngeist-gateway_2.2.1_linux_amd64_brew.tar.gz"
-      sha256 "15b344a14dd3c381d621ee446bfaae28eedc57ed8fa0ae963739fc13e3163713"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.0/ferngeist-gateway_2.3.0_linux_amd64_brew.tar.gz"
+      sha256 "edd1e1cfbf4cdf4f95bc587076d4bcd83b67f623b788b7cb01193cf4e1577a7b"
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.2.1/ferngeist-gateway_2.2.1_linux_arm64_brew.tar.gz"
-      sha256 "5084ce23827a96480a74dbe80e3b8896a6b577b3e4dcf02dd14356347be742c0"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.0/ferngeist-gateway_2.3.0_linux_arm64_brew.tar.gz"
+      sha256 "5d446a653ddb4522dfbcfea64e28a3ab7951b62ef472dd75025a3dca333e810c"
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
