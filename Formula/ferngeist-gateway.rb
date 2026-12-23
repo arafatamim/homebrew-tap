@@ -5,21 +5,21 @@
 class FerngeistGateway < Formula
   desc "Self-hosted backend service for ACP-compatible agents"
   homepage "https://github.com/arafatamim/ferngeist-acp-gateway"
-  version "2.3.1"
+  version "2.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.1/ferngeist-gateway_2.3.1_darwin_amd64_brew.tar.gz"
-      sha256 "439eb078b8285a2e0eac39cacdcd527da53d9b152b04c6fb2ada39e5f229c697"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.4.0/ferngeist-gateway_2.4.0_darwin_amd64_brew.tar.gz"
+      sha256 "eff88082067dd6a87a3bb7ad471f8e0589bcf549cdc17e992010ebfd668e80fa"
 
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.1/ferngeist-gateway_2.3.1_darwin_arm64_brew.tar.gz"
-      sha256 "d815d9d08b48c9d6003e8d7fafca48109989128aea61858711770bc34b5d7b8d"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.4.0/ferngeist-gateway_2.4.0_darwin_arm64_brew.tar.gz"
+      sha256 "7afa2b152d2c677f6dc2373ce0f7d27f4a101e6ba17b58bf90454bd06063f56d"
 
       define_method(:install) do
         bin.install "ferngeist-gateway"
@@ -29,15 +29,15 @@ class FerngeistGateway < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.1/ferngeist-gateway_2.3.1_linux_amd64_brew.tar.gz"
-      sha256 "b6faa5b02dd9c6e375cf1878c27e96ec8c5926841bb93cccc301327756e2fd6a"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.4.0/ferngeist-gateway_2.4.0_linux_amd64_brew.tar.gz"
+      sha256 "7487ffc5791d854953b365b52c529d550ebd6df9bdf116e142a0a887cb0b3304"
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.3.1/ferngeist-gateway_2.3.1_linux_arm64_brew.tar.gz"
-      sha256 "f2c872df77ded7d4ce9848cd1fcb2551dc26c5a01381be5111bb6b39aafd0fb4"
+      url "https://github.com/arafatamim/ferngeist-acp-gateway/releases/download/v2.4.0/ferngeist-gateway_2.4.0_linux_arm64_brew.tar.gz"
+      sha256 "fa34d51ebe7cefc08dc3babecfcc4d8f31bd2ac3285e3bfd8ffa37f012bf60c0"
       define_method(:install) do
         bin.install "ferngeist-gateway"
       end
@@ -45,7 +45,7 @@ class FerngeistGateway < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       Start the daemon with:
         ferngeist-gateway daemon install --keep-settings --lan
       It restarts on the new version shortly after each brew upgrade. Check
